@@ -1,6 +1,6 @@
 ```csharp
  string script = @"
-                    let d = $GetCurrentDate()
+                    let d = $GetCurrentDateTime()
                     message d
                 ";
 
